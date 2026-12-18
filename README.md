@@ -7,6 +7,7 @@ This repository serves two purposes: it houses the code for **research-digest-bo
 ## Recent Digests
 <!-- DIGEST_LIST_START -->
 
+- [2026-12-18](digest/2026-12-18.md)
 - [2026-12-17](digest/2026-12-17.md)
 - [2026-12-15](digest/2026-12-15.md)
 - [2026-12-11](digest/2026-12-11.md)
@@ -16,13 +17,12 @@ This repository serves two purposes: it houses the code for **research-digest-bo
 - [2026-12-05](digest/2026-12-05.md)
 - [2026-12-04](digest/2026-12-04.md)
 - [2026-12-03](digest/2026-12-03.md)
-- [2026-12-01](digest/2026-12-01.md)
 
 <!-- DIGEST_LIST_END -->
 
 ## Topic Tag Cloud
 <!-- TAG_CLOUD_START -->
-`#blog` (264) `#research` (232) `#transformers` (4) `#computervision` (3) `#deeplearning` (3) `#nlp` (2) `#llm` (2) `#optimization` (1) `#adam` (1) `#gradientdescent` (1) `#flashattention` (1) `#efficiency` (1) `#gpu` (1) `#diffusion` (1) `#generativeai` (1)
+`#blog` (269) `#research` (237) `#transformers` (4) `#computervision` (3) `#deeplearning` (3) `#llm` (2) `#nlp` (2) `#sort` (1) `#arxiv` (1) `#dpo` (1) `#rlhf` (1) `#alignment` (1) `#flashattention` (1) `#efficiency` (1) `#gpu` (1)
 
 <!-- TAG_CLOUD_END -->
 
