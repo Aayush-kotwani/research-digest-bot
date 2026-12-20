@@ -22,7 +22,7 @@ This repository serves two purposes: it houses the code for **research-digest-bo
 
 ## Topic Tag Cloud
 <!-- TAG_CLOUD_START -->
-`#blog` (271) `#research` (239) `#transformers` (4) `#computervision` (3) `#deeplearning` (3) `#llm` (2) `#nlp` (2) `#sort` (1) `#arxiv` (1) `#dpo` (1) `#rlhf` (1) `#alignment` (1) `#flashattention` (1) `#efficiency` (1) `#gpu` (1)
+`#blog` (271) `#research` (239) `#transformers` (4) `#computervision` (3) `#deeplearning` (3) `#nlp` (2) `#llm` (2) `#bert` (1) `#vit` (1) `#flashattention` (1) `#efficiency` (1) `#gpu` (1) `#diffusion` (1) `#generativeai` (1) `#dpo` (1)
 
 <!-- TAG_CLOUD_END -->
 
